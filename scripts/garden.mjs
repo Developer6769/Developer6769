@@ -18,44 +18,30 @@ assert.deepStrictEqual(streaks([1, 1, 0, 2, 3, 0]), { current: 2, longest: 2 });
 assert.deepStrictEqual(streaks([0, 1, 1, 1, 0, 1]), { current: 1, longest: 3 });
 
 function card(h, title, body) {
-  const blades = [];
-  for (let x = 50, i = 0; x < W - 40; x += 61, i++) {
-    const tall = 22 + ((i * 37) % 20), lean = ((i * 13) % 11) - 5;
-    blades.push(`<path d="M${x} ${h} Q${x + lean} ${h - tall / 2} ${x + lean * 2 + 3} ${h - tall}" />`);
-  }
-  return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${h}" viewBox="0 0 ${W} ${h}" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif">
-<defs><linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1c2940"/><stop offset="1" stop-color="#22361f"/></linearGradient>
-<clipPath id="r"><rect width="${W}" height="${h}" rx="24"/></clipPath></defs>
-<g clip-path="url(#r)"><rect width="${W}" height="${h}" fill="url(#bg)"/>
-<g stroke="#4f8a3a" stroke-width="2.5" fill="none" stroke-linecap="round">${blades.join('')}</g></g>
-<text x="60" y="62" fill="#8fd16a" font-size="15" font-weight="800" letter-spacing="2">✿ ${esc(title)}</text>
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${h}" viewBox="0 0 ${W} ${h}" font-family="JetBrains Mono, Consolas, Menlo, monospace">
+<rect x="0.5" y="0.5" width="${W - 1}" height="${h - 1}" rx="12" fill="#0d1117" stroke="#30363d"/>
+<text x="60" y="58" fill="#7d8590" font-size="15">// ${esc(title)}</text>
 ${body}</svg>`;
 }
 
 function gardenBeds(langs) {
   const rows = langs.map((l, i) => {
-    const y = 130 + i * 45, w = Math.max(20, (675 * l.pct) / 100);
-    return `<rect x="60" y="${y - 13}" width="26" height="26" rx="5" fill="${l.color}"/>
-<text x="73" y="${y + 4}" fill="#10151c" font-size="11" font-weight="800" text-anchor="middle">${esc(l.name.slice(0, 2).toUpperCase())}</text>
-<text x="101" y="${y + 6}" fill="#f2f5f0" font-size="18" font-weight="700">${esc(l.name)}</text>
-<rect x="303" y="${y - 10}" width="675" height="20" rx="10" fill="#3b4b42"/>
-<rect x="303" y="${y - 10}" width="${w}" height="20" rx="10" fill="${l.color}"/>
-<text x="1072" y="${y + 6}" fill="#b9d6a8" font-size="16" font-weight="700" text-anchor="end">${l.pct}%</text>`;
+    const y = 110 + i * 40, w = Math.max(8, (675 * l.pct) / 100);
+    return `<text x="60" y="${y + 5}" fill="#e6edf3" font-size="16">${esc(l.name)}</text>
+<rect x="303" y="${y - 3}" width="675" height="6" rx="3" fill="#21262d"/>
+<rect x="303" y="${y - 3}" width="${w}" height="6" rx="3" fill="${l.color}"/>
+<text x="1040" y="${y + 5}" fill="#7d8590" font-size="15" text-anchor="end">${l.pct}%</text>`;
   });
-  return card(160 + langs.length * 45, 'GARDEN BEDS', rows.join('\n'));
+  return card(120 + langs.length * 40, 'top_languages', rows.join('\n'));
 }
 
 function growingSeason(weeks, s) {
-  const fill = { NONE: '#2b3838', FIRST_QUARTILE: '#3a5a2a', SECOND_QUARTILE: '#4a7230', THIRD_QUARTILE: '#64993f', FOURTH_QUARTILE: '#8fd16a' };
-  const max = Math.max(...weeks.flatMap((w) => w.contributionDays.map((d) => d.contributionCount)));
-  const cells = weeks.flatMap((w, x) => w.contributionDays.map((d) => {
-    const c = d.contributionCount > 0 && d.contributionCount === max ? '#f2d06b' : fill[d.contributionLevel];
-    return `<rect x="${60 + x * 20}" y="${105 + new Date(d.date).getUTCDay() * 20}" width="16" height="16" rx="3" fill="${c}"><title>${d.date}: ${d.contributionCount}</title></rect>`;
-  }));
-  const stat = (i, label, value) => `<text x="665" y="${110 + i * 70}" fill="#9fc79a" font-size="13" font-family="Consolas, monospace" letter-spacing="2">${label}</text>
-<text x="665" y="${145 + i * 70}" fill="#f2f5f0" font-size="28" font-weight="800">${value}</text>`;
-  return card(330, `GROWING SEASON · ${weeks.length} WEEKS`, cells.join('') +
-    stat(0, 'WATERED IN A ROW', `${s.current} days`) + stat(1, 'LONGEST BLOOM', `${s.longest} days`) + stat(2, 'SEEDS THIS YEAR', s.year.toLocaleString('en-US')));
+  const fill = { NONE: '#161b22', FIRST_QUARTILE: '#0e4429', SECOND_QUARTILE: '#006d32', THIRD_QUARTILE: '#26a641', FOURTH_QUARTILE: '#39d353' };
+  const cells = weeks.flatMap((w, x) => w.contributionDays.map((d) =>
+    `<rect x="${60 + x * 20}" y="${95 + new Date(d.date).getUTCDay() * 20}" width="16" height="16" rx="3" fill="${fill[d.contributionLevel]}"><title>${d.date}: ${d.contributionCount}</title></rect>`));
+  const stat = (i, key, value) => `<text x="665" y="${110 + i * 45}" font-size="17"><tspan fill="#79c0ff">${key}</tspan><tspan fill="#7d8590"> = </tspan><tspan fill="#e6edf3">${value}</tspan><tspan fill="#7d8590">;</tspan></text>`;
+  return card(265, `activity · last ${weeks.length} weeks`, cells.join('') +
+    stat(0, 'current_streak', `${s.current}d`) + stat(1, 'longest_streak', `${s.longest}d`) + stat(2, `contributions_${new Date().getUTCFullYear()}`, s.year.toLocaleString('en-US')));
 }
 
 const { GITHUB_TOKEN, GITHUB_USER } = process.env;
