@@ -2,6 +2,11 @@
 
 <img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
 
+<p align="center">
+  <img src="assets/garden-beds.svg" alt="Top languages" width="100%" />
+  <img src="assets/growing-season.svg" alt="Contribution activity, last 26 weeks" width="100%" />
+</p>
+
 
 ## 📊 GitHub Stats & Trophies
 <p align="center">

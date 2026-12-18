@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="385" viewBox="0 0 1100 385" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1c2940"/><stop offset="1" stop-color="#22361f"/></linearGradient>
+<clipPath id="r"><rect width="1100" height="385" rx="24"/></clipPath></defs>
+<g clip-path="url(#r)"><rect width="1100" height="385" fill="url(#bg)"/>
+<g stroke="#4f8a3a" stroke-width="2.5" fill="none" stroke-linecap="round"><path d="M50 385 Q45 374 43 363" /><path d="M111 385 Q108 365.5 108 346" /><path d="M172 385 Q171 367 173 349" /><path d="M233 385 Q234 368.5 238 352" /><path d="M294 385 Q297 370 303 355" /><path d="M355 385 Q360 371.5 368 358" /><path d="M416 385 Q412 373 411 361" /><path d="M477 385 Q475 364.5 476 344" /><path d="M538 385 Q538 366 541 347" /><path d="M599 385 Q601 367.5 606 350" /><path d="M660 385 Q664 369 671 353" /><path d="M721 385 Q716 370.5 714 356" /><path d="M782 385 Q779 372 779 359" /><path d="M843 385 Q842 373.5 844 362" /><path d="M904 385 Q905 365 909 345" /><path d="M965 385 Q968 366.5 974 348" /><path d="M1026 385 Q1031 368 1039 351" /></g></g>
+<text x="60" y="62" fill="#8fd16a" font-size="15" font-weight="800" letter-spacing="2">✿ GARDEN BEDS</text>
+<rect x="60" y="117" width="26" height="26" rx="5" fill="#555555"/>
+<text x="73" y="134" fill="#10151c" font-size="11" font-weight="800" text-anchor="middle">C</text>
+<text x="101" y="136" fill="#f2f5f0" font-size="18" font-weight="700">C</text>
+<rect x="303" y="120" width="675" height="20" rx="10" fill="#3b4b42"/>
+<rect x="303" y="120" width="337.5" height="20" rx="10" fill="#555555"/>
+<text x="1072" y="136" fill="#b9d6a8" font-size="16" font-weight="700" text-anchor="end">50%</text>
+<rect x="60" y="162" width="26" height="26" rx="5" fill="#3178c6"/>
+<text x="73" y="179" fill="#10151c" font-size="11" font-weight="800" text-anchor="middle">TY</text>
+<text x="101" y="181" fill="#f2f5f0" font-size="18" font-weight="700">TypeScript</text>
+<rect x="303" y="165" width="675" height="20" rx="10" fill="#3b4b42"/>
+<rect x="303" y="165" width="216" height="20" rx="10" fill="#3178c6"/>
+<text x="1072" y="181" fill="#b9d6a8" font-size="16" font-weight="700" text-anchor="end">32%</text>
+<rect x="60" y="207" width="26" height="26" rx="5" fill="#e34c26"/>
+<text x="73" y="224" fill="#10151c" font-size="11" font-weight="800" text-anchor="middle">HT</text>
+<text x="101" y="226" fill="#f2f5f0" font-size="18" font-weight="700">HTML</text>
+<rect x="303" y="210" width="675" height="20" rx="10" fill="#3b4b42"/>
+<rect x="303" y="210" width="40.5" height="20" rx="10" fill="#e34c26"/>
+<text x="1072" y="226" fill="#b9d6a8" font-size="16" font-weight="700" text-anchor="end">6%</text>
+<rect x="60" y="252" width="26" height="26" rx="5" fill="#3572A5"/>
+<text x="73" y="269" fill="#10151c" font-size="11" font-weight="800" text-anchor="middle">PY</text>
+<text x="101" y="271" fill="#f2f5f0" font-size="18" font-weight="700">Python</text>
+<rect x="303" y="255" width="675" height="20" rx="10" fill="#3b4b42"/>
+<rect x="303" y="255" width="40.5" height="20" rx="10" fill="#3572A5"/>
+<text x="1072" y="271" fill="#b9d6a8" font-size="16" font-weight="700" text-anchor="end">6%</text>
+<rect x="60" y="297" width="26" height="26" rx="5" fill="#663399"/>
+<text x="73" y="314" fill="#10151c" font-size="11" font-weight="800" text-anchor="middle">CS</text>
+<text x="101" y="316" fill="#f2f5f0" font-size="18" font-weight="700">CSS</text>
+<rect x="303" y="300" width="675" height="20" rx="10" fill="#3b4b42"/>
+<rect x="303" y="300" width="27" height="20" rx="10" fill="#663399"/>
+<text x="1072" y="316" fill="#b9d6a8" font-size="16" font-weight="700" text-anchor="end">4%</text></svg>
