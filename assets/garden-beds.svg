@@ -3,12 +3,12 @@
 <text x="60" y="58" fill="#7d8590" font-size="15">// top_languages</text>
 <text x="60" y="115" fill="#e6edf3" font-size="16">C</text>
 <rect x="303" y="107" width="675" height="6" rx="3" fill="#21262d"/>
-<rect x="303" y="107" width="472.5" height="6" rx="3" fill="#555555"/>
-<text x="1040" y="115" fill="#7d8590" font-size="15" text-anchor="end">70%</text>
+<rect x="303" y="107" width="492.75" height="6" rx="3" fill="#555555"/>
+<text x="1040" y="115" fill="#7d8590" font-size="15" text-anchor="end">73%</text>
 <text x="60" y="155" fill="#e6edf3" font-size="16">TypeScript</text>
 <rect x="303" y="147" width="675" height="6" rx="3" fill="#21262d"/>
-<rect x="303" y="147" width="148.5" height="6" rx="3" fill="#3178c6"/>
-<text x="1040" y="155" fill="#7d8590" font-size="15" text-anchor="end">22%</text>
+<rect x="303" y="147" width="135" height="6" rx="3" fill="#3178c6"/>
+<text x="1040" y="155" fill="#7d8590" font-size="15" text-anchor="end">20%</text>
 <text x="60" y="195" fill="#e6edf3" font-size="16">Python</text>
 <rect x="303" y="187" width="675" height="6" rx="3" fill="#21262d"/>
 <rect x="303" y="187" width="33.75" height="6" rx="3" fill="#3572A5"/>
