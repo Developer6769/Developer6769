@@ -7,8 +7,8 @@
 <text x="1040" y="115" fill="#7d8590" font-size="15" text-anchor="end">77%</text>
 <text x="60" y="155" fill="#e6edf3" font-size="16">TypeScript</text>
 <rect x="303" y="147" width="675" height="6" rx="3" fill="#21262d"/>
-<rect x="303" y="147" width="108" height="6" rx="3" fill="#3178c6"/>
-<text x="1040" y="155" fill="#7d8590" font-size="15" text-anchor="end">16%</text>
+<rect x="303" y="147" width="101.25" height="6" rx="3" fill="#3178c6"/>
+<text x="1040" y="155" fill="#7d8590" font-size="15" text-anchor="end">15%</text>
 <text x="60" y="195" fill="#e6edf3" font-size="16">Python</text>
 <rect x="303" y="187" width="675" height="6" rx="3" fill="#21262d"/>
 <rect x="303" y="187" width="33.75" height="6" rx="3" fill="#3572A5"/>
